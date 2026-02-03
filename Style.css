@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    margin: 0;
+    font-family: Inter, sans-serif, verdana;
+}
+body{
+    background-color: hsl(0, 0%, 90%);
+}
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;}
+#myh2{
+    margin-bottom: 20px;
+    font-family: monospace;
+}
+#container-body{
+    text-align: center;
+    margin-top: 50px;
+    border-radius: 8px;
+    padding: 50px 100px;
+    border: 1px solid #e7e7e7;
+    background-color: #f6f6f6;
+    box-shadow: 2px 2px 4px #c0c0c0;
+}
+#pokemon{
+    border-radius: 5px;
+    border: 1px solid #e7e7e7;
+    height: 25px;
+    width: 200px;
+    outline: none;
+    padding-left: 5px;
+}
+#pokemon::placeholder{
+    color: #b0b0b0;
+}
+#searchBtn{
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    width: 80px;
+    cursor: pointer;
+}
+#searchBtn:hover{
+    background-color: #d1d1d1;
+}
+/* Image */
+#container-img{
+    text-align: center;
+    margin-top: 100px;
+    border-radius: 5px;
+    height: 200px;
+    width: 450px;
+    background-color: #f6f6f6;
+    border: 1px solid #e7e7e7;
+    box-shadow: 3px 3px 6px #c0c0c0;
+}
+#container-img img{
+    width: 200px;
+}
